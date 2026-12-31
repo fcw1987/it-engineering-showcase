@@ -1,13 +1,13 @@
-# Interview presentations
+# IT Engineering Showcase
 
-Presentations by Franklin Waggoner.
+Selected IT engineering projects by Franklin Waggoner: identity lifecycle automation and AI-enabled support workflows.
 
 | Presentation | Live presentation | PowerPoint |
 | --- | --- | --- |
-| Launchpad | [Open Launchpad](https://fcw1987.github.io/interview-presentations/launchpad/) | [Download](launchpad/Launchpad.pptx) |
-| AI Workflows | [Open AI Workflows](https://fcw1987.github.io/interview-presentations/ai-workflows/) | [Download](ai-workflows/AI_Workflows.pptx) |
+| Launchpad | [Open Launchpad](https://fcw1987.github.io/it-engineering-showcase/launchpad/) | [Download](launchpad/Launchpad.pptx) |
+| AI Workflows | [Open AI Workflows](https://fcw1987.github.io/it-engineering-showcase/ai-workflows/) | [Download](ai-workflows/AI_Workflows.pptx) |
 
-[Presentation index](https://fcw1987.github.io/interview-presentations/)
+[Showcase index](https://fcw1987.github.io/it-engineering-showcase/)
 
 Each HTML presentation includes its own styling, SVG artwork, JavaScript navigation, interactive project walkthroughs, and speaker notes. There are no external runtime dependencies or build steps. The PowerPoint companions also include speaker notes.
 
